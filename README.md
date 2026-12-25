@@ -10,19 +10,17 @@
 
 Building reliable software. Exploring intelligent systems.
 
-\<div align="left">
-
-\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">
-&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-101713?style=for-the-badge&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LinkedIn-101713?style=for-the-badge\&logo=linkedin\&logoColor=A6FFB5)" />
-\</a>
-\<a href="mailto\:YOUR_EMAIL">
-&#x20; \<img src="[https://img.shields.io/badge/Email-101713?style=for-the-badge&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/Email-101713?style=for-the-badge\&logo=gmail\&logoColor=A6FFB5)" />
-\</a>
-\<a href="tel:+91YOUR_PHONE_NUMBER">
-&#x20; \<img src="[https://img.shields.io/badge/Phone-101713?style=for-the-badge&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/Phone-101713?style=for-the-badge\&logo=phone\&logoColor=A6FFB5)" />
-\</a>
-
-\</div>
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">
+&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=A6FFB5)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:YOUR_EMAIL">
+&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge\&logo=gmail\&logoColor=A6FFB5)" alt="Email"/>
+&#x20; \</a>
+&#x20; \<a href="tel:+91YOUR_PHONE_NUMBER">
+&#x20;   \<img src="[https://img.shields.io/badge/PHONE-0D1117?style=for-the-badge&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/PHONE-0D1117?style=for-the-badge\&logo=phone\&logoColor=A6FFB5)" alt="Phone"/>
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -87,7 +85,7 @@ codescope/
 
 `PYTHON` `FASTAPI` `POSTGRESQL` `REDIS` `PGVECTOR` `GITHUB API` `DOCKER`
 
-[→ Source Code](https://github.com/Skhunmeer/CodeScope)
+[→ Explore CodeScope](https://github.com/Skhunmeer/CodeScope)
 
 ---
 
@@ -96,7 +94,7 @@ codescope/
 | Category       | Technologies                         |
 | -------------- | ------------------------------------ |
 | Languages      | Python, SQL, C++                     |
-| Backend        | FastAPI, REST APIs                   |
+| Backend        | FastAPI, Flask, REST APIs            |
 | Databases      | PostgreSQL, SQLAlchemy, Alembic      |
 | Infrastructure | Redis, Docker, Git, GitHub Actions   |
 | AI Engineering | RAG, LLMs, embeddings, vector search |
@@ -127,12 +125,12 @@ STATUS     Open to internship opportunities
 
 ---
 
-\<div align="center">
+\<p align="center">
 
 **`khunmeer@github:~$ exit`**
 
 *Build deliberately. Learn continuously.*
 
-\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">   \<img src="[https://img.shields.io/badge/LINKEDIN-101713?style=flat-square&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LINKEDIN-101713?style=flat-square\&logo=linkedin\&logoColor=A6FFB5)" /> \</a> \<a href="mailto\:YOUR_EMAIL">   \<img src="[https://img.shields.io/badge/EMAIL-101713?style=flat-square&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/EMAIL-101713?style=flat-square\&logo=gmail\&logoColor=A6FFB5)" /> \</a> \<a href="tel:+91YOUR_PHONE_NUMBER">   \<img src="[https://img.shields.io/badge/PHONE-101713?style=flat-square&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/PHONE-101713?style=flat-square\&logo=phone\&logoColor=A6FFB5)" /> \</a>
+\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">   \<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square\&logo=linkedin\&logoColor=A6FFB5)" alt="LinkedIn"/> \</a> \<a href="mailto\:YOUR_EMAIL">   \<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=flat-square&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/EMAIL-0D1117?style=flat-square\&logo=gmail\&logoColor=A6FFB5)" alt="Email"/> \</a> \<a href="tel:+91YOUR_PHONE_NUMBER">   \<img src="[https://img.shields.io/badge/PHONE-0D1117?style=flat-square&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/PHONE-0D1117?style=flat-square\&logo=phone\&logoColor=A6FFB5)" alt="Phone"/> \</a>
 
-\</div>
+\</p>
