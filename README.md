@@ -1,18 +1,14 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&text=Syed%20Khunmeer&fontColor=e6edf3&fontSize=46&fontAlignY=42&desc=Backend%20%26%20AI%20Engineer&descSize=18&descAlignY=72" alt="Syed Khunmeer, Backend and AI Engineer">
+<img src="./header.svg" width="100%" alt="Syed Khunmeer, Backend and AI Engineer. Building reliable backend systems and intelligent applications powered by LLMs, RAG, and modern infrastructure.">
 
 <br><br>
 
-**Building reliable backend systems and intelligent applications<br>powered by LLMs, RAG, and modern infrastructure.**
-
-<a href="https://www.linkedin.com/in/syed-khunmeer"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzVlZWFkNCIgZD0iTTMgOWg0djEySDN6TTMgM2g0djRIM3pNMTAgOWg0djJjMy00IDgtMiA4IDN2N2gtNHYtN2MwLTMtNC0zLTQgMHY3aC00eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
-<a href="mailto:syedkhunmeer164@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email"></a>
-<a href="tel:+918978551170"><img src="https://img.shields.io/badge/Phone-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzVlZWFkNCIgZD0iTTYgMmw0IDEgMSA1LTMgMmMyIDMgMyA0IDYgNmwyLTMgNSAxIDEgNC0zIDRDMTAgMjIgMiAxNCAyIDV6Ii8%2BPC9zdmc%2B" alt="Phone"></a>
+<a href="#01-technical-expertise">Expertise</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#02-featured-projects">Projects</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#03-how-i-build">How I Build</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#04-contact">Contact</a>
 
 </div>
 
----
+<br>
 
 ## `01` Technical Expertise
 
@@ -46,54 +42,61 @@
 ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=5eead4)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=5eead4)
 
----
+<br>
 
 ## `02` Featured Projects
 
-### [CodeScope ↗](https://github.com/Skhunmeer/CodeScope)
+### ◆ CodeScope
 
-**AI-powered GitHub Pull Request review engine** with a multi-tenant backend, repository-aware RAG, GitHub App integration and asynchronous processing.
+> **AI-powered GitHub Pull Request review engine**<br>
+> Code reviews informed by the context of the repository, not only the diff.
 
 ```mermaid
 flowchart LR
-    A[Pull Request] --> B[GitHub App]
-    B --> C[FastAPI]
-    C --> D[Async Processing]
-    D --> E[Repository-aware RAG]
-    F[(PostgreSQL + pgvector)] --> E
-    E --> G[LLM Code Review]
+    PR([Pull Request]) --> APP[GitHub App] --> API[FastAPI] --> JOB[Async Processing]
+    JOB --> RAG[Repository RAG] --> LLM[LLM Review]
+    DB[(PostgreSQL + pgvector)] --> RAG
 ```
 
-`FastAPI` `PostgreSQL` `Redis` `pgvector`
+| Area | Implementation |
+| :--- | :--- |
+| **Architecture** | Multi-tenant backend |
+| **Intelligence** | Repository-aware RAG and LLM-powered reviews |
+| **Integration** | GitHub App with asynchronous processing |
+| **Stack** | `FastAPI` `PostgreSQL` `Redis` `pgvector` |
+
+**[Explore the repository →](https://github.com/Skhunmeer/CodeScope)**
 
 <br>
 
-### Resolve &nbsp;<sub><code>IN DEVELOPMENT</code></sub>
+### ◇ Resolve &nbsp;<sub><code>IN DEVELOPMENT</code></sub>
 
-**AI-powered customer support and operations platform.**
+> **AI-powered customer support and operations platform**<br>
+> Designed to bring AI assistance to support work, with human review of suggested responses.
 
-| Planned capability | Purpose |
+**Planned scope:** `Ticket Management` `AI Classification` `Knowledge-base RAG` `Human-reviewed Suggestions`
+
+<br>
+
+## `03` How I Build
+
+| Principle | In practice |
 | :--- | :--- |
-| Ticket management | Organize support work |
-| AI classification | Categorize incoming tickets |
-| Knowledge-base RAG | Retrieve relevant support context |
-| Human-reviewed suggestions | Keep people in control of responses |
+| **Reliability first** | Design for failure, not only the happy path |
+| **Grounded intelligence** | Base model output on relevant source material |
+| **Measured quality** | Evaluate retrieval and answers, not impressions |
+| **Human oversight** | Keep people in control of consequential actions |
 
----
+<br>
 
-## `03` Engineering Principles
-
-```yaml
-reliability:  design for failure, not only the happy path
-context:      ground model output in relevant source material
-evaluation:   measure retrieval and answers, not impressions
-oversight:    keep people in control of consequential actions
-```
-
----
+## `04` Contact
 
 <div align="center">
 
-<code>khunmeer@github:~$ open to technical conversations</code>
+**Let’s talk backend systems, RAG and LLM engineering.**
+
+<a href="https://www.linkedin.com/in/syed-khunmeer"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzVlZWFkNCIgZD0iTTMgOWg0djEySDN6TTMgM2g0djRIM3pNMTAgOWg0djJjMy00IDgtMiA4IDN2N2gtNHYtN2MwLTMtNC0zLTQgMHY3aC00eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+<a href="mailto:syedkhunmeer164@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email"></a>
+<a href="tel:+918978551170"><img src="https://img.shields.io/badge/Phone-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzVlZWFkNCIgZD0iTTYgMmw0IDEgMSA1LTMgMmMyIDMgMyA0IDYgNmwyLTMgNSAxIDEgNC0zIDRDMTAgMjIgMiAxNCAyIDV6Ii8%2BPC9zdmc%2B" alt="Phone"></a>
 
 </div>
