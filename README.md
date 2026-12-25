@@ -1,166 +1,138 @@
-<div align="center">
+ <div align="center">
 
-# Syed Khunmeer
+# SYED KHUNMEER
 
-**AI / ML Engineer** · B.E. Computer Science, 3rd Year
+### BACKEND ENGINEERING · AI SYSTEMS · INNOVATION
 
-<sub>I build machine learning systems end to end: data → model → API → deployment.</sub>
+**Building intelligent applications. Engineering reliable systems.**
+
+Focused on backend architecture, full-stack development, and practical AI integration.
 
 <br/>
 
-<img src="https://img.shields.io/badge/OPEN%20TO-AI%2FML%20INTERNSHIPS-30D158?style=for-the-badge&labelColor=1C1C1E" />
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/syed-khunmeer"><img src="https://img.shields.io/badge/LinkedIn-1C1C1E?style=flat-square&logo=linkedin&logoColor=F5F5F7" /></a>
-<a href="mailto:syedkhunmeer164@gmail.com"><img src="https://img.shields.io/badge/Email_me-1C1C1E?style=flat-square&logo=gmail&logoColor=F5F5F7" /></a>
-<a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1C1C1E?style=flat-square&logo=github&logoColor=F5F5F7" /></a>
-<a href="LINK_TO_YOUR_RESUME"><img src="https://img.shields.io/badge/Resume-1C1C1E?style=flat-square&logo=readthedocs&logoColor=F5F5F7" /></a>
+[LinkedIn](https://www.linkedin.com/in/syed-khunmeer) · [Email](mailto:syedkhunmeer164@gmail.com) · [Repositories](https://github.com/SKhunmeer?tab=repositories)
 
 </div>
 
-<br/>
+---
 
-```bash
-$ ./khunmeer --summary
+## 01 / ENGINEERING PROFILE
 
-role         AI / ML Engineer (intern-ready)
-education    B.E. Computer Science · 3rd year
-strengths    ML pipelines · deep learning · LLM apps · model deployment
-looking_for  AI/ML internship · research collaboration
-reachable    syedkhunmeer164@gmail.com
-```
+I'm a computer science student focused on backend engineering and AI-powered application development.
 
-<br/>
+I enjoy turning real-world problems into practical software through well-structured APIs, reliable databases, secure application design, and useful AI capabilities.
 
-## `01` What I work on
+**Areas of focus**
 
-| | |
-| :-- | :-- |
-| **Machine Learning** | Feature engineering, model selection, evaluation, error analysis |
-| **Deep Learning** | CNNs, transformers, training and fine-tuning with PyTorch |
-| **LLM Applications** | RAG pipelines, embeddings, vector search, prompt design |
-| **Deployment** | FastAPI services, Docker, reproducible environments |
+- Backend architecture and REST API development
+- Full-stack application engineering
+- Database design and data management
+- Authentication, authorization and application security
+- Background processing and asynchronous workflows
+- Retrieval-Augmented Generation and LLM applications
+- Testing, observability and deployment
 
-<br/>
+---
 
-## `02` Featured projects
-
-> Each project shows **the problem, what I built, and the measurable result.**
+## 02 / SELECTED ENGINEERING WORK
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%">
 
-### 🔹 Project Name
-**Problem:** one line on the real-world problem
-**Built:** model/approach in one line
-**Result:** `92% accuracy` · `latency 120ms` · `1.2k users`
+### 01 — RESOLVE
+**AI-Powered Customer Support & Operations Platform**
 
-`Python` `PyTorch` `FastAPI`
+`IN DEVELOPMENT`
 
-[Code](https://github.com/YOUR_USERNAME/REPO) · [Demo](#)
+A full-stack platform designed to help organizations manage customer support requests, organize ticket workflows, and use AI to assist support teams.
 
-</td>
-<td width="50%" valign="top">
+**Planned engineering capabilities**
 
-### 🔹 Project Name
-**Problem:** one line on the real-world problem
-**Built:** model/approach in one line
-**Result:** `metric` · `metric`
+- Multi-tenant organization and user management
+- Ticket creation, assignment and lifecycle management
+- AI-powered ticket classification and priority detection
+- Knowledge-base RAG for contextual response suggestions
+- Human-reviewed AI response generation
+- SLA tracking, escalation and operational analytics
+- Audit logs and role-based access control
 
-`LangChain` `FAISS` `Streamlit`
+**Planned technology stack**
 
-[Code](https://github.com/YOUR_USERNAME/REPO) · [Demo](#)
+`Python` `FastAPI` `PostgreSQL` `Redis` `pgvector` `Next.js` `TypeScript` `Docker`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="100%">
 
-### 🔹 Project Name
-**Problem:** one line on the real-world problem
-**Built:** model/approach in one line
-**Result:** `metric` · `metric`
+### 02 — EV STATION LOCATOR
+**EV Charging Station Discovery Platform**
 
-`OpenCV` `TensorFlow` `Docker`
+A full-stack application focused on helping users discover electric vehicle charging stations through a mobile-oriented interface and backend API.
 
-[Code](https://github.com/YOUR_USERNAME/REPO) · [Demo](#)
+**Engineering areas**
 
-</td>
-<td width="50%" valign="top">
+- Flask backend and REST API development
+- Flutter application
+- Station data and location-based workflows
 
-### 🔹 Project Name
-**Problem:** one line on the real-world problem
-**Built:** model/approach in one line
-**Result:** `metric` · `metric`
+`Python` `Flask` `Flutter` `REST APIs`
 
-`scikit-learn` `Pandas` `Flask`
-
-[Code](https://github.com/YOUR_USERNAME/REPO) · [Demo](#)
+[VIEW SOURCE CODE →](https://github.com/SKhunmeer/EV-STATION-LOCATOR)
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
-## `03` Tech stack
+## 03 / TECHNICAL TOOLKIT
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, SQL, C++ |
+| Backend | FastAPI, Flask, REST APIs |
+| Databases | PostgreSQL, SQLAlchemy, Alembic |
+| Caching & Jobs | Redis, background workers |
+| AI Engineering | RAG, LLM integration, embeddings, vector search |
+| Infrastructure | Docker, Git, GitHub Actions |
+| Frontend | Next.js, TypeScript, Tailwind CSS |
+
+---
+
+## 04 / CURRENT DIRECTION
+
+```text
+FOCUS       Backend & Full-Stack Engineering
+BUILDING    Resolve — AI Support Platform
+EXPLORING   RAG & Practical AI Applications
+LEARNING    Distributed Systems & System Design
+PRACTICING  Data Structures & Algorithms
+```
+
+---
+
+## 05 / GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-1C1C1E?style=flat-square&logo=python&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/PyTorch-1C1C1E?style=flat-square&logo=pytorch&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/TensorFlow-1C1C1E?style=flat-square&logo=tensorflow&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/scikit--learn-1C1C1E?style=flat-square&logo=scikitlearn&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/Hugging_Face-1C1C1E?style=flat-square&logo=huggingface&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/OpenCV-1C1C1E?style=flat-square&logo=opencv&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/FastAPI-1C1C1E?style=flat-square&logo=fastapi&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/Docker-1C1C1E?style=flat-square&logo=docker&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/Git-1C1C1E?style=flat-square&logo=git&logoColor=F5F5F7" />
-<img src="https://img.shields.io/badge/SQL-1C1C1E?style=flat-square&logo=postgresql&logoColor=F5F5F7" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SKhunmeer&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKhunmeer&layout=compact&hide_border=true&theme=transparent" />
 
 </div>
 
-<br/>
-
-## `04` How I work
-
-```bash
-$ cat principles.txt
-
-→ every project has a README, a demo, and reproducible setup
-→ I report metrics, not just "it works"
-→ I read papers and rebuild what I learn
-→ I ship small, then iterate
-```
-
-<br/>
-
-## `05` Currently
-
-```bash
-$ git log --oneline -n 3
-
-▸ building    [your current project]
-▸ learning    transformers, RAG, model evaluation
-▸ practicing  DSA for interviews
-```
-
-<br/>
+---
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=F5F5F7&text_color=86868B&icon_color=30D158" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=1D1D1F&text_color=6E6E73&icon_color=248A3D" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true" />
-</picture>
+### LET'S BUILD SOMETHING MEANINGFUL.
 
-<br/><br/>
+Open to backend engineering and AI engineering internship opportunities.
 
-**Hiring for AI/ML? Let's talk.**
+[LinkedIn](https://www.linkedin.com/in/syed-khunmeer) · [Email](mailto:syedkhunmeer164@gmail.com) · [GitHub](https://github.com/SKhunmeer)
 
-[syedkhunmeer164@gmail.com](mailto:syedkhunmeer164@gmail.com) · [linkedin.com/in/syed-khunmeer](https://www.linkedin.com/in/syed-khunmeer)
+<sub>Engineering systems. Exploring AI. Building with purpose.</sub>
 
 </div>
