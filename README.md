@@ -1,134 +1,138 @@
- <div align="center">
-
-<img src="./assets/hero.svg" width="100%" alt="Syed Khunmeer — Backend Engineering, AI Systems and Innovation" />
-
-<br/>
-
-**BACKEND ENGINEERING / APPLIED AI / FULL-STACK DEVELOPMENT**
-
-Building software that solves real problems.
-
-[Repositories](https://github.com/Skhunmeer?tab=repositories) · [GitHub](https://github.com/Skhunmeer)
-
-</div>
-
-<br/>
-
-```text
-01   PROFILE
-────────────────────────────────────────────────────────────
-
-I am a computer science student focused on backend engineering
-and AI-powered application development.
-
-I enjoy engineering the systems behind applications:
-well-designed APIs, reliable data layers, secure workflows,
-background processing and practical AI integration.
-
-CURRENT INTERESTS
-  Backend architecture       Database engineering
-  Applied AI & RAG           Full-stack applications
-  System design              Software reliability
+```bash
+┌──────────────────────────────────────────────────────────┐
+│  khunmeer@github:~$ whoami                               │
+└──────────────────────────────────────────────────────────┘
 ```
 
-<br/>
+# Syed Khunmeer
 
-## 02 / FEATURED SYSTEM
+`BACKEND ENGINEERING` · `AI SYSTEMS` · `FULL-STACK DEVELOPMENT`
 
-<table>
-<tr>
-<td>
+Building reliable software. Exploring intelligent systems.
 
-<img src="./assets/resolve-mark.svg" width="76" alt="Resolve mark"/>
+\<div align="left">
 
-# RESOLVE
+\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-101713?style=for-the-badge&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LinkedIn-101713?style=for-the-badge\&logo=linkedin\&logoColor=A6FFB5)" />
+\</a>
+\<a href="mailto\:YOUR_EMAIL">
+&#x20; \<img src="[https://img.shields.io/badge/Email-101713?style=for-the-badge&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/Email-101713?style=for-the-badge\&logo=gmail\&logoColor=A6FFB5)" />
+\</a>
+\<a href="tel:+91YOUR_PHONE_NUMBER">
+&#x20; \<img src="[https://img.shields.io/badge/Phone-101713?style=for-the-badge&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/Phone-101713?style=for-the-badge\&logo=phone\&logoColor=A6FFB5)" />
+\</a>
 
-**INTELLIGENT CUSTOMER OPERATIONS PLATFORM**
+\</div>
+
+---
+
+### `$ cat about.txt`
+
+Computer science student focused on backend engineering and AI-powered applications.
+
+Interested in building reliable systems through thoughtful API architecture, database engineering, security, and practical AI integration.
+
+```yaml
+focus:
+  - Backend engineering
+  - Full-stack application development
+  - Retrieval-Augmented Generation
+  - AI application engineering
+  - System design
+
+currently_building: Resolve
+currently_learning: Distributed systems and AI engineering
+```
+
+### `$ ls ./projects`
+
+**01. resolve/**
 
 `IN DEVELOPMENT`
 
-A full-stack platform designed to transform fragmented customer support workflows into an organized, AI-assisted operational system.
+**Resolve — AI Customer Support & Operations Platform**
 
-**THE SYSTEM**
-
-- Organization-based workspaces and role-based permissions
-- Ticket creation, assignment and lifecycle management
-- AI classification, priority detection and sentiment analysis
-- Knowledge-base ingestion and semantic retrieval
-- Context-aware response suggestions with human approval
-- SLA monitoring, escalation and operational analytics
-- Audit trails and asynchronous job processing
-
-**PLANNED STACK**
-
-`PYTHON` · `FASTAPI` · `POSTGRESQL` · `REDIS` · `PGVECTOR` · `NEXT.JS` · `TYPESCRIPT`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 03 / ENGINEERING TOOLKIT
-
-| DOMAIN | TECHNOLOGIES |
-|:--|:--|
-| Languages | Python · SQL · C++ |
-| Backend | FastAPI · Flask · REST APIs |
-| Data | PostgreSQL · SQLAlchemy · Alembic |
-| Infrastructure | Redis · Docker · Git · GitHub Actions |
-| AI | RAG · LLM integration · Embeddings · Vector search |
-| Frontend | Next.js · TypeScript · Tailwind CSS |
-
-<br/>
-
-## 04 / OTHER WORK
-
-**EV STATION LOCATOR**
-
-A mobile-oriented application for discovering electric vehicle charging stations.
-
-`FLASK` / `FLUTTER` / `REST API`
-
-[EXPLORE REPOSITORY ↗](https://github.com/Skhunmeer/EV-STATION-LOCATOR)
-
-<br/>
-
-## 05 / ENGINEERING MINDSET
-
-<div align="center">
-
-| 01 — DESIGN | 02 — ENGINEER | 03 — IMPROVE |
-|:---:|:---:|:---:|
-| Understand the problem | Build reliable systems | Test and iterate |
-
-</div>
-
-I value clear architecture, maintainable code, measurable reliability and understanding the engineering decisions behind every feature.
-
-<br/>
-
-## 06 / CURRENT TRANSMISSION
+A full-stack platform designed to organize customer support workflows and assist teams with AI-powered classification, knowledge retrieval, and human-reviewed response suggestions.
 
 ```text
-BUILDING       Resolve — AI customer operations
-FOCUS          Backend & full-stack engineering
-EXPLORING      Production RAG and LLM applications
-STRENGTHENING  DSA, system design and backend fundamentals
+resolve/
+├── organization-management/
+├── ticket-management/
+├── ai-classification/
+├── knowledge-base/
+├── rag-retrieval/
+├── response-assistance/
+├── sla-management/
+└── analytics/
 ```
 
-<br/>
+`PYTHON` `FASTAPI` `POSTGRESQL` `REDIS` `PGVECTOR` `NEXT.JS` `TYPESCRIPT`
 
-<div align="center">
+**02. codescope/**
 
-### HAVE AN INTERESTING ENGINEERING PROBLEM?
+**CodeScope — AI-Powered GitHub Pull Request Review Engine**
 
-**Let's connect and build something meaningful.**
+A multi-tenant AI-powered code review platform that integrates with GitHub to analyse pull requests, retrieve relevant repository context, and generate contextual review feedback.
 
-[EXPLORE MY REPOSITORIES ↗](https://github.com/Skhunmeer?tab=repositories)
+```text
+codescope/
+├── multi-tenant-architecture/
+├── github-app-integration/
+├── webhook-processing/
+├── ai-code-review/
+├── rag-retrieval/
+├── background-workers/
+└── observability/
+```
 
-<br/>
+`PYTHON` `FASTAPI` `POSTGRESQL` `REDIS` `PGVECTOR` `GITHUB API` `DOCKER`
 
-<sub>SYED KHUNMEER / ENGINEERING PORTFOLIO / 2026</sub>
+[→ Source Code](https://github.com/Skhunmeer/CodeScope)
 
-</div>
+---
+
+### `$ cat tech-stack.json`
+
+| Category       | Technologies                         |
+| -------------- | ------------------------------------ |
+| Languages      | Python, SQL, C++                     |
+| Backend        | FastAPI, REST APIs                   |
+| Databases      | PostgreSQL, SQLAlchemy, Alembic      |
+| Infrastructure | Redis, Docker, Git, GitHub Actions   |
+| AI Engineering | RAG, LLMs, embeddings, vector search |
+| Frontend       | Next.js, TypeScript, Tailwind CSS    |
+
+---
+
+### `$ cat engineering-principles.md`
+
+```text
+01. Understand the problem before choosing the stack.
+02. Build simple architectures that can evolve.
+03. Treat security and reliability as core requirements.
+04. Test assumptions, not just happy paths.
+05. Use AI to solve problems, not to add complexity.
+```
+
+---
+
+### `$ echo $CURRENT_STATUS`
+
+```text
+ROLE       Backend / AI Engineering Intern
+FOCUS      Backend systems and AI applications
+LEARNING   System design · DSA · Production AI
+STATUS     Open to internship opportunities
+```
+
+---
+
+\<div align="center">
+
+**`khunmeer@github:~$ exit`**
+
+*Build deliberately. Learn continuously.*
+
+\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">   \<img src="[https://img.shields.io/badge/LINKEDIN-101713?style=flat-square&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LINKEDIN-101713?style=flat-square\&logo=linkedin\&logoColor=A6FFB5)" /> \</a> \<a href="mailto\:YOUR_EMAIL">   \<img src="[https://img.shields.io/badge/EMAIL-101713?style=flat-square&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/EMAIL-101713?style=flat-square\&logo=gmail\&logoColor=A6FFB5)" /> \</a> \<a href="tel:+91YOUR_PHONE_NUMBER">   \<img src="[https://img.shields.io/badge/PHONE-101713?style=flat-square&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/PHONE-101713?style=flat-square\&logo=phone\&logoColor=A6FFB5)" /> \</a>
+
+\</div>
