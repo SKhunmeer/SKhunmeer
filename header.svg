@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320">
+  <rect x="1" y="1" width="838" height="318" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 48H839" stroke="#30363d"/>
+  <circle cx="28" cy="25" r="6" fill="#484f58"/>
+  <circle cx="48" cy="25" r="6" fill="#484f58"/>
+  <circle cx="68" cy="25" r="6" fill="#5eead4"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="812" y="30" text-anchor="end" font-size="14" fill="#8b949e">khunmeer@github: ~</text>
+    <text x="48" y="92" font-size="17" fill="#5eead4">$ whoami</text>
+    <text x="46" y="157" font-size="54" font-weight="700" fill="#f0f6fc">Syed Khunmeer</text>
+    <text x="48" y="198" font-size="24" fill="#5eead4">Backend &amp; AI Engineer</text>
+    <path d="M48 221H792" stroke="#30363d"/>
+    <text x="48" y="256" font-size="17" fill="#c9d1d9">Building reliable backend systems and intelligent applications</text>
+    <text x="48" y="284" font-size="17" fill="#c9d1d9">powered by LLMs, RAG, and modern infrastructure.</text>
+  </g>
+</svg>
