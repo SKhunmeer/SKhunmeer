@@ -1,221 +1,134 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:080D18,50:101D35,100:172D50&text=SYED%20KHUNMEER&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=BACKEND%20ENGINEERING%20%7C%20AI%20SYSTEMS%20%7C%20INNOVATION&descSize=13&descAlignY=68&descColor=93C5FD" width="100%" />
+<img src="./assets/hero.svg" width="100%" alt="Syed Khunmeer — Backend Engineering, AI Systems and Innovation" />
 
 <br/>
 
-### Building intelligent applications. Engineering reliable systems.
+**BACKEND ENGINEERING / APPLIED AI / FULL-STACK DEVELOPMENT**
 
-I develop backend systems and AI-powered applications with a focus on **architecture, data engineering, and practical AI integration.**
+Building software that solves real problems.
+
+[Repositories](https://github.com/Skhunmeer?tab=repositories) · [GitHub](https://github.com/Skhunmeer)
+
+</div>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/syed-khunmeer"><img src="https://img.shields.io/badge/LINKEDIN-111827?style=for-the-badge&logo=linkedin&logoColor=93C5FD" /></a>
-<a href="mailto:syedkhunmeer164@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=93C5FD" /></a>
-<a href="https://github.com/SKhunmeer?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-111827?style=for-the-badge&logo=github&logoColor=93C5FD" /></a>
+```text
+01   PROFILE
+────────────────────────────────────────────────────────────
 
-<br/><br/>
+I am a computer science student focused on backend engineering
+and AI-powered application development.
 
-<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%26%20AI%20ENGINEERING-172D50?style=flat-square" />
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIPS-123B32?style=flat-square" />
+I enjoy engineering the systems behind applications:
+well-designed APIs, reliable data layers, secure workflows,
+background processing and practical AI integration.
 
-</div>
+CURRENT INTERESTS
+  Backend architecture       Database engineering
+  Applied AI & RAG           Full-stack applications
+  System design              Software reliability
+```
 
----
+<br/>
 
-<div align="center">
-
-## 01 — ENGINEERING IDENTITY
-
-**SYSTEMS THINKING. BACKEND ENGINEERING. PRACTICAL AI.**
-
-</div>
-
-I'm a computer science student focused on building reliable software systems and intelligent applications.
-
-My approach combines backend fundamentals with modern AI capabilities — from API design and database architecture to retrieval systems and LLM-powered workflows.
-
-| ENGINEERING DOMAIN | AREAS OF INTEREST |
-|:---|:---|
-| Backend Engineering | API design, authentication, multi-tenancy |
-| Data Engineering | PostgreSQL, data modelling, query design |
-| AI Engineering | RAG, embeddings, LLM integration |
-| Systems Engineering | Redis, background jobs, observability |
-| Full-Stack Development | Next.js, TypeScript, application design |
-
----
-
-<div align="center">
-
-## 02 — FEATURED ENGINEERING PROJECT
-
-<sub>BUILDING SOFTWARE AROUND REAL-WORLD PROBLEMS</sub>
-
-</div>
+## 02 / FEATURED SYSTEM
 
 <table>
 <tr>
-<td width="100%">
+<td>
 
-<div align="center">
+<img src="./assets/resolve-mark.svg" width="76" alt="Resolve mark"/>
 
-# ◈ RESOLVE
+# RESOLVE
 
-### AI-POWERED CUSTOMER SUPPORT & OPERATIONS PLATFORM
+**INTELLIGENT CUSTOMER OPERATIONS PLATFORM**
 
-<img src="https://img.shields.io/badge/PROJECT-IN%20DEVELOPMENT-172D50?style=for-the-badge&labelColor=080D18" />
+`IN DEVELOPMENT`
 
-</div>
+A full-stack platform designed to transform fragmented customer support workflows into an organized, AI-assisted operational system.
 
-A full-stack platform designed to help organizations manage customer support operations, organize incoming requests, and assist support teams with contextual AI.
+**THE SYSTEM**
 
-**THE PROBLEM**
-
-Support teams deal with scattered requests, repetitive questions, inconsistent prioritization, and slow response workflows.
-
-**THE SOLUTION**
-
-Resolve brings ticket management, knowledge retrieval, AI-assisted classification, and human-reviewed response suggestions into one platform.
-
-**PLANNED ENGINEERING CAPABILITIES**
-
-- Multi-tenant organizations and role-based access control
-- Ticket creation, assignment, status and lifecycle management
-- AI-based ticket classification and priority detection
-- Knowledge-base ingestion and RAG-powered retrieval
+- Organization-based workspaces and role-based permissions
+- Ticket creation, assignment and lifecycle management
+- AI classification, priority detection and sentiment analysis
+- Knowledge-base ingestion and semantic retrieval
 - Context-aware response suggestions with human approval
 - SLA monitoring, escalation and operational analytics
-- Audit trails and asynchronous background processing
+- Audit trails and asynchronous job processing
 
-**PLANNED TECHNOLOGY ARCHITECTURE**
+**PLANNED STACK**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,nextjs,ts,tailwind,docker&theme=dark" />
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## 03 — TECHNOLOGY STACK
-
-<sub>TOOLS AND TECHNOLOGIES I WORK WITH</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,cpp,fastapi,flask,postgres,mysql,redis&theme=dark" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,ts,nextjs,tailwind&theme=dark" />
-
-<br/><br/>
-
-**BACKEND** · Python · FastAPI · Flask · REST APIs
-
-**DATABASES** · PostgreSQL · SQL · SQLAlchemy · Alembic · Redis
-
-**AI ENGINEERING** · RAG · LLM APIs · Embeddings · Vector Search
-
-**FRONTEND** · Next.js · TypeScript · Tailwind CSS
-
-**TOOLS** · Docker · Git · GitHub Actions · Linux
-
-</div>
-
----
-
-<div align="center">
-
-## 04 — ENGINEERING INTERESTS
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◉ Backend Architecture
-
-- Modular application design
-- API security and authentication
-- Database engineering
-- Background processing
-
-</td>
-<td width="50%" valign="top">
-
-### ◉ Applied AI
-
-- Retrieval-Augmented Generation
-- Semantic search
-- LLM application development
-- AI workflow integration
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ◉ Reliability
-
-- Automated testing
-- Observability
-- Error handling
-- Deployment practices
-
-</td>
-<td width="50%" valign="top">
-
-### ◉ Problem Solving
-
-- Data structures and algorithms
-- System design fundamentals
-- Engineering trade-offs
-- Continuous improvement
+`PYTHON` · `FASTAPI` · `POSTGRESQL` · `REDIS` · `PGVECTOR` · `NEXT.JS` · `TYPESCRIPT`
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
-<div align="center">
+## 03 / ENGINEERING TOOLKIT
 
-## 05 — GITHUB ACTIVITY
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SKhunmeer&show_icons=true&hide_border=true&bg_color=080D18&title_color=93C5FD&text_color=C9D1D9&icon_color=60A5FA" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SKhunmeer&layout=compact&hide_border=true&bg_color=080D18&title_color=93C5FD&text_color=C9D1D9" />
+| DOMAIN | TECHNOLOGIES |
+|:--|:--|
+| Languages | Python · SQL · C++ |
+| Backend | FastAPI · Flask · REST APIs |
+| Data | PostgreSQL · SQLAlchemy · Alembic |
+| Infrastructure | Redis · Docker · Git · GitHub Actions |
+| AI | RAG · LLM integration · Embeddings · Vector search |
+| Frontend | Next.js · TypeScript · Tailwind CSS |
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=SKhunmeer&hide_border=true&background=080D18&ring=60A5FA&fire=60A5FA&currStreakLabel=93C5FD&sideLabels=C9D1D9&dates=8492A6" />
+## 04 / OTHER WORK
+
+**EV STATION LOCATOR**
+
+A mobile-oriented application for discovering electric vehicle charging stations.
+
+`FLASK` / `FLUTTER` / `REST API`
+
+[EXPLORE REPOSITORY ↗](https://github.com/Skhunmeer/EV-STATION-LOCATOR)
+
+<br/>
+
+## 05 / ENGINEERING MINDSET
+
+<div align="center">
+
+| 01 — DESIGN | 02 — ENGINEER | 03 — IMPROVE |
+|:---:|:---:|:---:|
+| Understand the problem | Build reliable systems | Test and iterate |
 
 </div>
 
----
-
-<div align="center">
-
-## LET'S CONNECT
-
-**Interested in building reliable systems and meaningful AI applications.**
-
-Open to Backend Engineering and AI Engineering Internship opportunities.
+I value clear architecture, maintainable code, measurable reliability and understanding the engineering decisions behind every feature.
 
 <br/>
 
-<a href="https://www.linkedin.com/in/syed-khunmeer">LINKEDIN</a> &nbsp; · &nbsp;
-<a href="mailto:syedkhunmeer164@gmail.com">EMAIL</a> &nbsp; · &nbsp;
-<a href="https://github.com/SKhunmeer">GITHUB</a>
+## 06 / CURRENT TRANSMISSION
 
-<br/><br/>
+```text
+BUILDING       Resolve — AI customer operations
+FOCUS          Backend & full-stack engineering
+EXPLORING      Production RAG and LLM applications
+STRENGTHENING  DSA, system design and backend fundamentals
+```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:080D18,100:172D50&section=footer" width="100%" />
+<br/>
 
-<sub>ENGINEER WITH PURPOSE. BUILD WITH INTENT. KEEP ITERATING.</sub>
+<div align="center">
+
+### HAVE AN INTERESTING ENGINEERING PROBLEM?
+
+**Let's connect and build something meaningful.**
+
+[EXPLORE MY REPOSITORIES ↗](https://github.com/Skhunmeer?tab=repositories)
+
+<br/>
+
+<sub>SYED KHUNMEER / ENGINEERING PORTFOLIO / 2026</sub>
 
 </div>
