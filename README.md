@@ -4,13 +4,23 @@
 
 <br><br>
 
-<a href="#01-technical-expertise">Expertise</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#02-featured-projects">Projects</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#03-how-i-build">How I Build</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#04-contact">Contact</a>
+<a href="#about-me">About</a> &nbsp;|&nbsp; <a href="#technical-expertise">Expertise</a> &nbsp;|&nbsp; <a href="#featured-projects">Projects</a> &nbsp;|&nbsp; <a href="#contact">Contact</a>
 
 </div>
 
-<br>
+## About Me
 
-## `01` Technical Expertise
+I’m **Syed Khunmeer**, a Backend & AI Engineer working where **backend architecture** meets **LLM-powered applications**.
+
+My focus is on APIs, data layers and retrieval pipelines that give language models relevant context. My featured work applies this to code review with **CodeScope** and customer support operations with **Resolve**.
+
+| Focus | What it covers |
+| :--- | :--- |
+| **Backend Engineering** | APIs, data storage and asynchronous processing |
+| **AI Engineering** | Retrieval, embeddings and LLM integration |
+| **Engineering Approach** | Reliability, evaluation and human oversight |
+
+## Technical Expertise
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=5eead4)
@@ -42,43 +52,35 @@
 ![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=5eead4)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=5eead4)
 
-<br>
+## Featured Projects
 
-## `02` Featured Projects
+### ◆ [CodeScope](https://github.com/Skhunmeer/CodeScope)
 
-### ◆ CodeScope
+> **AI-powered GitHub Pull Request review engine**
 
-> **AI-powered GitHub Pull Request review engine**<br>
-> Code reviews informed by the context of the repository, not only the diff.
+Code reviews informed by repository context, delivered through a GitHub App integration.
 
-```mermaid
-flowchart LR
-    PR([Pull Request]) --> APP[GitHub App] --> API[FastAPI] --> JOB[Async Processing]
-    JOB --> RAG[Repository RAG] --> LLM[LLM Review]
-    DB[(PostgreSQL + pgvector)] --> RAG
-```
+- **Architecture:** multi-tenant backend with asynchronous processing
+- **Intelligence:** repository-aware RAG and LLM-powered code reviews
+- **Stack:** `FastAPI` `PostgreSQL` `Redis` `pgvector`
 
-| Area | Implementation |
-| :--- | :--- |
-| **Architecture** | Multi-tenant backend |
-| **Intelligence** | Repository-aware RAG and LLM-powered reviews |
-| **Integration** | GitHub App with asynchronous processing |
-| **Stack** | `FastAPI` `PostgreSQL` `Redis` `pgvector` |
+**[View repository →](https://github.com/Skhunmeer/CodeScope)**
 
-**[Explore the repository →](https://github.com/Skhunmeer/CodeScope)**
-
-<br>
+---
 
 ### ◇ Resolve &nbsp;<sub><code>IN DEVELOPMENT</code></sub>
 
-> **AI-powered customer support and operations platform**<br>
-> Designed to bring AI assistance to support work, with human review of suggested responses.
+> **AI-powered customer support and operations platform**
 
-**Planned scope:** `Ticket Management` `AI Classification` `Knowledge-base RAG` `Human-reviewed Suggestions`
+Built around the idea that AI can assist support work while people review its suggested responses.
 
-<br>
+**Planned scope**
 
-## `03` How I Build
+- Ticket management and AI classification
+- Knowledge-base RAG
+- Human-reviewed response suggestions
+
+## Engineering Principles
 
 | Principle | In practice |
 | :--- | :--- |
@@ -87,9 +89,7 @@ flowchart LR
 | **Measured quality** | Evaluate retrieval and answers, not impressions |
 | **Human oversight** | Keep people in control of consequential actions |
 
-<br>
-
-## `04` Contact
+## Contact
 
 <div align="center">
 
