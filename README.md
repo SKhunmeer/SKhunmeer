@@ -1,136 +1,99 @@
-```bash
-┌──────────────────────────────────────────────────────────┐
-│  khunmeer@github:~$ whoami                               │
-└──────────────────────────────────────────────────────────┘
-```
+<div align="center">
 
-# Syed Khunmeer
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&text=Syed%20Khunmeer&fontColor=e6edf3&fontSize=46&fontAlignY=42&desc=Backend%20%26%20AI%20Engineer&descSize=18&descAlignY=72" alt="Syed Khunmeer, Backend and AI Engineer">
 
-`BACKEND ENGINEERING` · `AI SYSTEMS` · `FULL-STACK DEVELOPMENT`
+<br><br>
 
-Building reliable software. Exploring intelligent systems.
+**Building reliable backend systems and intelligent applications<br>powered by LLMs, RAG, and modern infrastructure.**
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">
-&#x20;   \<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=A6FFB5)" alt="LinkedIn"/>
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge\&logo=gmail\&logoColor=A6FFB5)" alt="Email"/>
-&#x20; \</a>
-&#x20; \<a href="tel:+91YOUR_PHONE_NUMBER">
-&#x20;   \<img src="[https://img.shields.io/badge/PHONE-0D1117?style=for-the-badge&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/PHONE-0D1117?style=for-the-badge\&logo=phone\&logoColor=A6FFB5)" alt="Phone"/>
-&#x20; \</a>
-\</p>
+<a href="https://www.linkedin.com/in/syed-khunmeer"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzVlZWFkNCIgZD0iTTMgOWg0djEySDN6TTMgM2g0djRIM3pNMTAgOWg0djJjMy00IDgtMiA4IDN2N2gtNHYtN2MwLTMtNC0zLTQgMHY3aC00eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
+<a href="mailto:syedkhunmeer164@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=5eead4" alt="Email"></a>
+<a href="tel:+918978551170"><img src="https://img.shields.io/badge/Phone-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzVlZWFkNCIgZD0iTTYgMmw0IDEgMSA1LTMgMmMyIDMgMyA0IDYgNmwyLTMgNSAxIDEgNC0zIDRDMTAgMjIgMiAxNCAyIDV6Ii8%2BPC9zdmc%2B" alt="Phone"></a>
+
+</div>
 
 ---
 
-### `$ cat about.txt`
+## `01` Technical Expertise
 
-Computer science student focused on backend engineering and AI-powered applications.
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=5eead4)
+![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=flat-square&logo=cplusplus&logoColor=5eead4)
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=5eead4)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square)
 
-Interested in building reliable systems through thoughtful API architecture, database engineering, security, and practical AI integration.
+**Backend & Infrastructure**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=5eead4)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=5eead4)
+![Redis](https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=5eead4)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0d1117?style=flat-square&logo=sqlalchemy&logoColor=5eead4)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=5eead4)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0d1117?style=flat-square)
+
+**AI Engineering**<br>
+![RAG](https://img.shields.io/badge/RAG-0d1117?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=langchain&logoColor=5eead4)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=langgraph&logoColor=5eead4)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-0d1117?style=flat-square)
+![Vector Search](https://img.shields.io/badge/Vector_Search-0d1117?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-0d1117?style=flat-square)
+![Ragas](https://img.shields.io/badge/Ragas-0d1117?style=flat-square)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-0d1117?style=flat-square)
+
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=5eead4)
+![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=5eead4)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=5eead4)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=flat-square&logo=githubactions&logoColor=5eead4)
+
+---
+
+## `02` Featured Projects
+
+### [CodeScope ↗](https://github.com/Skhunmeer/CodeScope)
+
+**AI-powered GitHub Pull Request review engine** with a multi-tenant backend, repository-aware RAG, GitHub App integration and asynchronous processing.
+
+```mermaid
+flowchart LR
+    A[Pull Request] --> B[GitHub App]
+    B --> C[FastAPI]
+    C --> D[Async Processing]
+    D --> E[Repository-aware RAG]
+    F[(PostgreSQL + pgvector)] --> E
+    E --> G[LLM Code Review]
+```
+
+`FastAPI` `PostgreSQL` `Redis` `pgvector`
+
+<br>
+
+### Resolve &nbsp;<sub><code>IN DEVELOPMENT</code></sub>
+
+**AI-powered customer support and operations platform.**
+
+| Planned capability | Purpose |
+| :--- | :--- |
+| Ticket management | Organize support work |
+| AI classification | Categorize incoming tickets |
+| Knowledge-base RAG | Retrieve relevant support context |
+| Human-reviewed suggestions | Keep people in control of responses |
+
+---
+
+## `03` Engineering Principles
 
 ```yaml
-focus:
-  - Backend engineering
-  - Full-stack application development
-  - Retrieval-Augmented Generation
-  - AI application engineering
-  - System design
-
-currently_building: Resolve
-currently_learning: Distributed systems and AI engineering
-```
-
-### `$ ls ./projects`
-
-**01. resolve/**
-
-`IN DEVELOPMENT`
-
-**Resolve — AI Customer Support & Operations Platform**
-
-A full-stack platform designed to organize customer support workflows and assist teams with AI-powered classification, knowledge retrieval, and human-reviewed response suggestions.
-
-```text
-resolve/
-├── organization-management/
-├── ticket-management/
-├── ai-classification/
-├── knowledge-base/
-├── rag-retrieval/
-├── response-assistance/
-├── sla-management/
-└── analytics/
-```
-
-`PYTHON` `FASTAPI` `POSTGRESQL` `REDIS` `PGVECTOR` `NEXT.JS` `TYPESCRIPT`
-
-**02. codescope/**
-
-**CodeScope — AI-Powered GitHub Pull Request Review Engine**
-
-A multi-tenant AI-powered code review platform that integrates with GitHub to analyse pull requests, retrieve relevant repository context, and generate contextual review feedback.
-
-```text
-codescope/
-├── multi-tenant-architecture/
-├── github-app-integration/
-├── webhook-processing/
-├── ai-code-review/
-├── rag-retrieval/
-├── background-workers/
-└── observability/
-```
-
-`PYTHON` `FASTAPI` `POSTGRESQL` `REDIS` `PGVECTOR` `GITHUB API` `DOCKER`
-
-[→ Explore CodeScope](https://github.com/Skhunmeer/CodeScope)
-
----
-
-### `$ cat tech-stack.json`
-
-| Category       | Technologies                         |
-| -------------- | ------------------------------------ |
-| Languages      | Python, SQL, C++                     |
-| Backend        | FastAPI, Flask, REST APIs            |
-| Databases      | PostgreSQL, SQLAlchemy, Alembic      |
-| Infrastructure | Redis, Docker, Git, GitHub Actions   |
-| AI Engineering | RAG, LLMs, embeddings, vector search |
-| Frontend       | Next.js, TypeScript, Tailwind CSS    |
-
----
-
-### `$ cat engineering-principles.md`
-
-```text
-01. Understand the problem before choosing the stack.
-02. Build simple architectures that can evolve.
-03. Treat security and reliability as core requirements.
-04. Test assumptions, not just happy paths.
-05. Use AI to solve problems, not to add complexity.
+reliability:  design for failure, not only the happy path
+context:      ground model output in relevant source material
+evaluation:   measure retrieval and answers, not impressions
+oversight:    keep people in control of consequential actions
 ```
 
 ---
 
-### `$ echo $CURRENT_STATUS`
+<div align="center">
 
-```text
-ROLE       Backend / AI Engineering Intern
-FOCUS      Backend systems and AI applications
-LEARNING   System design · DSA · Production AI
-STATUS     Open to internship opportunities
-```
+<code>khunmeer@github:~$ open to technical conversations</code>
 
----
-
-\<p align="center">
-
-**`khunmeer@github:~$ exit`**
-
-*Build deliberately. Learn continuously.*
-
-\<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME)">   \<img src="[https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square&logo=linkedin&logoColor=A6FFB5](https://img.shields.io/badge/LINKEDIN-0D1117?style=flat-square\&logo=linkedin\&logoColor=A6FFB5)" alt="LinkedIn"/> \</a> \<a href="mailto\:YOUR_EMAIL">   \<img src="[https://img.shields.io/badge/EMAIL-0D1117?style=flat-square&logo=gmail&logoColor=A6FFB5](https://img.shields.io/badge/EMAIL-0D1117?style=flat-square\&logo=gmail\&logoColor=A6FFB5)" alt="Email"/> \</a> \<a href="tel:+91YOUR_PHONE_NUMBER">   \<img src="[https://img.shields.io/badge/PHONE-0D1117?style=flat-square&logo=phone&logoColor=A6FFB5](https://img.shields.io/badge/PHONE-0D1117?style=flat-square\&logo=phone\&logoColor=A6FFB5)" alt="Phone"/> \</a>
-
-\</p>
+</div>
