@@ -1,25 +1,21 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=YOUR_NAME&fontSize=50&fontColor=ffffff&animation=fadeIn" alt="Header">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0B,50:2B0A0F,100:5C1A1B&height=200&section=header&text=YOUR_NAME&fontSize=50&fontColor=E8C872&animation=fadeIn" alt="Header">
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C9A227&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+Welcome+to+my+profile;Backend+Developer+%7C+AI%2FML+Enthusiast;Competitive+Programmer+%26+Problem+Solver" alt="Introduction">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=24&duration=3000&pause=900&color=C9A227&center=true&vCenter=true&width=650&lines=Backend+Developer;AI+%2F+ML+Enthusiast;Competitive+Programmer;Problem+Solver" alt="Roles">
 </p>
 
 ## 🚀 About Me
 
-> I turn complex problems into clean, efficient and scalable solutions.
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3>⚙️ Backend Development</h3>Designing APIs, databases and server logic built to scale.</td>
-    <td width="50%" valign="top"><h3>🤖 AI / Machine Learning</h3>Exploring intelligent, data-driven applications.</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><h3>🏆 Competitive Programming</h3>Sharpening data structures and algorithms through practice.</td>
-    <td width="50%" valign="top"><h3>🧩 Problem Solving</h3>Breaking big challenges into simple, testable steps.</td>
-  </tr>
-</table>
+~~~yaml
+focus:
+  backend: "APIs, databases and scalable server logic"
+  ai_ml: "Intelligent, data-driven applications"
+  competitive_programming: "Data structures and algorithms"
+approach: "Break big problems into simple, testable steps"
+open_to: "Collaboration on meaningful projects"
+~~~
 
 ## 🎮 Contribution Game
 <picture>
@@ -35,5 +31,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" alt="Footer">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5C1A1B,50:2B0A0F,100:0B0B0B&height=100&section=footer" alt="Footer">
 </p>
