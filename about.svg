@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 210" font-family="Consolas, Menlo, monospace" font-size="17">
+  <rect width="800" height="210" rx="12" fill="#0D1117"/>
+  <style>
+    text { opacity: 0; animation: show .6s forwards; }
+    @keyframes show { to { opacity: 1; } }
+  </style>
+  <text x="30" y="40" fill="#39D353">$ cat about.txt</text>
+  <text x="30" y="80" fill="#E6EDF3" style="animation-delay:.6s">I'm a developer who enjoys hard problems.</text>
+  <text x="30" y="112" fill="#E6EDF3" style="animation-delay:1.2s">I like finding out why things break,</text>
+  <text x="30" y="144" fill="#E6EDF3" style="animation-delay:1.8s">then building solutions that are clean and reliable.</text>
+  <text x="30" y="184" fill="#8B949E" style="animation-delay:2.6s"># always learning, always shipping</text>
+</svg>
