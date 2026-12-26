@@ -1,22 +1,24 @@
 <h1 align="center">Hi 👋, I'm YOUR NAME</h1>
-<p align="center">Full Stack Developer from India</p>
+<p align="center"><b>Full Stack Developer · India</b></p>
 
-## About Me
-- 🔭 Working on **your current project**
-- 🌱 Learning **what you're learning**
-- 🌐 [Portfolio](https://example.com) · [LinkedIn](https://linkedin.com/in/your-id) · [Email](mailto:you@example.com)
+<p align="center">
+  <a href="https://linkedin.com/in/your-id"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat" alt="Profile views">
+</p>
 
-## Tech Stack
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
+---
 
-## Contribution Game
+### 🛠️ Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github" alt="Tech stack">
+</p>
+
+### 🎮 Contribution Game
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg">
+  <img width="100%" alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg">
 </picture>
 
-## Activity
-<img width="100%" alt="activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true">
+### 📈 Activity
+<img width="100%" alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact&hide_border=true">
