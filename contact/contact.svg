@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 80" font-family="Consolas, Menlo, monospace" font-size="18">
+  <rect width="800" height="80" rx="12" fill="#0D1117"/>
+  <text x="30" y="47" fill="#39D353">$ ./connect.sh</text>
+  <rect x="185" y="31" width="10" height="20" fill="#39D353"><animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
