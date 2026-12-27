@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" font-family="Consolas, Menlo, monospace">
   <rect width="800" height="220" rx="12" fill="#0D1117"/>
   <circle cx="24" cy="22" r="6" fill="#FF5F56"/><circle cx="44" cy="22" r="6" fill="#FFBD2E"/><circle cx="64" cy="22" r="6" fill="#27C93F"/>
-  <clipPath id="a"><rect x="0" y="50" height="35" width="0"><animate attributeName="width" from="0" to="800" begin="0.3s" dur="1.5s" fill="freeze"/></rect></clipPath>
-  <clipPath id="b"><rect x="0" y="85" height="60" width="0"><animate attributeName="width" from="0" to="800" begin="1.3s" dur="2s" fill="freeze"/></rect></clipPath>
-  <clipPath id="c"><rect x="0" y="145" height="35" width="0"><animate attributeName="width" from="0" to="800" begin="2.8s" dur="2s" fill="freeze"/></rect></clipPath>
+  <clipPath id="a"><rect x="0" y="50" height="35" width="0"><animate attributeName="width" from="0" to="130" begin="0.3s" dur="1s" fill="freeze"/></rect></clipPath>
+  <clipPath id="b"><rect x="0" y="85" height="60" width="0"><animate attributeName="width" from="0" to="370" begin="1.3s" dur="1.5s" fill="freeze"/></rect></clipPath>
+  <clipPath id="c"><rect x="0" y="145" height="35" width="0"><animate attributeName="width" from="0" to="510" begin="2.8s" dur="2s" fill="freeze"/></rect></clipPath>
   <text clip-path="url(#a)" x="30" y="72" font-size="18" fill="#00FFA3">$ whoami</text>
   <text clip-path="url(#b)" x="30" y="125" font-size="40" font-weight="bold" fill="#E6EDF3">SYED KHUNMEER</text>
   <text clip-path="url(#c)" x="30" y="166" font-size="17" fill="#8B949E">&gt; Backend | AI/ML | Competitive programming</text>
